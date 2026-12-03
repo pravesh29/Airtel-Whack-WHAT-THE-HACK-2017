@@ -184,6 +184,6 @@ actions = {
     'time': conti,
 }
 
-# Client key of my wit.api app
-client = Wit('JBAOZNWZAHBPJBAR5GF2NOBB37AOVIN3', actions)
+# Server access token of the Wit.ai app, read from the environment
+client = Wit(os.environ["WIT_ACCESS_TOKEN"], actions)
 #client.interactive()
